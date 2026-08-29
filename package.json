@@ -1,0 +1,13 @@
+{
+  "name": "scaniverse-glb-web-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Statyczny webowy viewer modeli GLB/GLTF/PLY, przygotowany m.in. dla eksportów ze Scaniverse.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
